@@ -1,4 +1,4 @@
-# KIND Token MVP 🌍
+# KIND Token MVP 
 
 **Make Some Money. Do Some Good.**
 
@@ -6,7 +6,7 @@ KIND Token is a Regenerative Finance (ReFi) platform that bridges the gap betwee
 
 ![KIND Token Banner](https://images.unsplash.com/photo-1542601906990-b4d3fb7d5b1e?q=80&w=1200)
 
-## 🚀 Key Features
+## Key Features
 
 ### 1. Immersive Exploration (`/explore`)
 *   **3D Interactive Globe**: A stunning, full-screen interactive Earth (Three.js) that visualizes impact projects globally.
@@ -44,7 +44,7 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## 📁 Project Structure
+## Project Structure
 
 *   `src/app`: App Router pages (`/explore`, `/rewards`, `/about`, etc.).
 *   `src/components`:
@@ -54,10 +54,10 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
     *   `ui/`: ShadanCN UI primitives.
 *   `src/data`: Mock data for Nonprofits, Events, and Projects.
 
-## 🤝 Contributing
+##  Contributing
 
 We welcome contributions! Please see our [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to submit pull requests.
 
-## 📜 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
